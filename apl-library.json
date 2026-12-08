@@ -1,0 +1,20 @@
+{
+  "name": "ansible_creator",
+  "package": "ansible-creator",
+  "version": "1.0.0",
+  "title": "مكتبة ansible_creator — مكتبة ansible_creator للغة APL للغة APL",
+  "description": "مكتبة ansible_creator للغة APL. كلمات عربية للغة APL تلف حزمة ansible_creator.",
+  "entry": "ansible_creator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ansible-creator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ansible_creator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ansible_creator"
+}
